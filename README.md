@@ -6,7 +6,7 @@ Research data for *Security Evidence for Cross-Domain Authentication in the Inte
 
 [StudyMap.csv](supplement/StudyMap.csv) lists the 125 included studies, their manuscript reference numbers, mechanisms, evidence categories, and property codes. [Selection.csv](supplement/Selection.csv) covers 202 screening records: 125 included, 60 excluded, 15 background and 2 linked records. For search strings, reasons for noninclusion, source locations, and agreement denominators, see the [supplement guide](supplement/README.md).
 
-Run `python -X utf8 supplement/check.py` with Python 3.10 or later and assertions enabled. It checks the study counts, agreement coefficients, property and mechanism tables, and timing projections against the Origin export. It does not run the protocol models or repeat the measurements.
+Run `python -X utf8 supplement/check.py` with Python 3.10 or later and assertions enabled. It checks the study counts, agreement coefficients, property and mechanism tables, and timing projections using the study records and aggregate tables. It does not run the protocol models or repeat the measurements.
 
 ## Case studies and performance
 

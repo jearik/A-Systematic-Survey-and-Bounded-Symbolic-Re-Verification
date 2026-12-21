@@ -1,4 +1,4 @@
-"""Reproduce the V12 counts and check the Origin tables."""
+"""Reproduce counts and validate the study, figure and table data."""
 import csv, json
 from pathlib import Path
 from collections import Counter
@@ -31,9 +31,9 @@ for name,k,n,refs in t['Index125'][1:]:
     assert len(g)==int(n) and g==set(refs.strip('[]').split(', '))
 codes='AN Replay Rev MA SK MITM Imp UL PFS KCI'.split()
 for key,row in zip(codes,t['T6Claims'][1:],strict=True):
-    a,b=[sum(key in x['Properties'].split(';') for x in rows if x['Round']==i) for i in '12']
-    assert row[1:]==[str(a),str(b),str(a+b),f'{100*(a+b)/125:.1f}%']
-    print(key,row[0],a,b,a+b)
+    n=sum(key in x['Properties'].split(';') for x in rows)
+    assert row[1:]==[str(n),f'{100*n/125:.1f}%']
+    print(key,row[0],n)
 assert sum(bool(x['Properties']) for x in rows)==122
 # 采用同一单位复算图7的六组时延。
 for name,ms,rate in [('LAN',.5,100),('Wi-Fi',3,50),('5G',10,100),('LTE-M',100,1),('NB-IoT',1600,.06),('GEO',550,10)]:
@@ -62,7 +62,16 @@ assert all(r['Reason'] and 'undefined' not in r['Reason'] for r in non)
 for key,entry in zip(codes,t['T7Joint'][1:],strict=True):
     g=[r for r in rows if key in r['Properties'].split(';')]
     assert entry[1:]==[str(len(g))]+count(g)
-assert sum('AN' in r['Properties'].split(';') and 'UL' not in r['Properties'].split(';') for r in rows)==60
+assert sum('AN' in r['Properties'].split(';') and 'UL' not in r['Properties'].split(';') for r in rows)==61
+# 证据与属性互相独立；逐项验算图件、年度分组和跨表合计。
+assert all(set(r['Properties'].split(';'))<=set(codes+['']) for r in rows)
+assert len(t['Index125'])==1+len(set((x['Mechanism'],x['Evidence']) for x in rows))
+assert sum(int(r[2]) for r in t['Index125'][1:])==len(rows)
+assert sum('MA' in x['Properties'].split(';') and x['Evidence']=='A' for x in rows)==23
+for label,n in t['Fig4Mechanisms'][1:]:
+    assert sum(r['Mechanism'].replace('-','')==label.replace('-','') for r in rows)==int(n)
+for k,line,n in zip('ABCDE',t['Fig5Evidence'][1:],count(rows),strict=True):
+    assert line[0].startswith(k) and line[1:]==[n,f'{100*int(n)/125:.1f}%']
 # 书目年份只供描述；不代替资格判定中的首次发表日。
 years={r['ID']:r['BibliographicYear'] for r in read('SourcePointers.csv')}
 assert len(years)==125

@@ -1,924 +1,631 @@
 {
- "T1Reviews": [
-  [
-   "Review",
-   "Unit of analysis",
-   "Coverage and method",
-   "Security evidence"
+  "Fig4Mechanisms": [
+    [
+      "Mechanism",
+      "Count"
+    ],
+    [
+      "Ledger-mediated",
+      "68"
+    ],
+    [
+      "Other conventional",
+      "19"
+    ],
+    [
+      "Certificateless",
+      "16"
+    ],
+    [
+      "Privacy credential",
+      "6"
+    ],
+    [
+      "Group or ring signature",
+      "6"
+    ],
+    [
+      "Post-quantum",
+      "6"
+    ],
+    [
+      "Hardware or device",
+      "4"
+    ]
   ],
-  [
-   "IoT access management [20]",
-   "Identity and access control",
-   "Grouped by function",
-   "Authentication, authorization, auditing, and federation"
+  "Fig5Evidence": [
+    [
+      "Evidence",
+      "Count",
+      "Share"
+    ],
+    [
+      "A: Symbolic analysis",
+      "26",
+      "20.8%"
+    ],
+    [
+      "B: Computational argument",
+      "41",
+      "32.8%"
+    ],
+    [
+      "C: Belief logic",
+      "11",
+      "8.8%"
+    ],
+    [
+      "D: Other formal claim",
+      "12",
+      "9.6%"
+    ],
+    [
+      "E: Informal or none of A--D",
+      "35",
+      "28.0%"
+    ]
   ],
-  [
-   "IoT key agreement [21]",
-   "Authentication and key agreement",
-   "Protocol phases and cryptographic techniques",
-   "Security services, threats, and analysis methods"
+  "Fig6Matrix": [
+    [
+      "Mechanism",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Total"
+    ],
+    [
+      "Ledger-mediated",
+      "16",
+      "13",
+      "8",
+      "11",
+      "20",
+      "68"
+    ],
+    [
+      "Certificateless",
+      "3",
+      "7",
+      "1",
+      "1",
+      "4",
+      "16"
+    ],
+    [
+      "Privacy credential",
+      "1",
+      "1",
+      "1",
+      "0",
+      "3",
+      "6"
+    ],
+    [
+      "Hardware or device",
+      "1",
+      "2",
+      "1",
+      "0",
+      "0",
+      "4"
+    ],
+    [
+      "Group or ring signature",
+      "0",
+      "5",
+      "0",
+      "0",
+      "1",
+      "6"
+    ],
+    [
+      "Post-quantum",
+      "1",
+      "5",
+      "0",
+      "0",
+      "0",
+      "6"
+    ],
+    [
+      "Other conventional",
+      "4",
+      "8",
+      "0",
+      "0",
+      "7",
+      "19"
+    ],
+    [
+      "Total",
+      "26",
+      "41",
+      "11",
+      "12",
+      "35",
+      "125"
+    ]
   ],
-  [
-   "Blockchain-assisted authentication [22]",
-   "Authentication and session key generation",
-   "Applications and technical features",
-   "Security properties, verification methods, and adversary models"
+  "T5Ledger": [
+    [
+      "Ledger role",
+      "Total",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    [
+      "Primary evidence",
+      "68",
+      "16",
+      "13",
+      "8",
+      "11",
+      "20"
+    ],
+    [
+      "Other mechanism primary",
+      "41",
+      "6",
+      "22",
+      "2",
+      "1",
+      "10"
+    ],
+    [
+      "No ledger",
+      "15",
+      "4",
+      "6",
+      "0",
+      "0",
+      "5"
+    ],
+    [
+      "Unclear",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "Total",
+      "125",
+      "26",
+      "41",
+      "11",
+      "12",
+      "35"
+    ]
   ],
-  [
-   "Industrial IoT [17]",
-   "Ledger-assisted authentication",
-   "2021 review by mechanism",
-   "Role of ledgers in industrial authentication"
+  "T6Claims": [
+    [
+      "Property",
+      "Total",
+      "Share"
+    ],
+    [
+      "Anonymity or identity hiding",
+      "106",
+      "84.8%"
+    ],
+    [
+      "Replay resistance",
+      "99",
+      "79.2%"
+    ],
+    [
+      "Revocation",
+      "86",
+      "68.8%"
+    ],
+    [
+      "Mutual authentication",
+      "84",
+      "67.2%"
+    ],
+    [
+      "Session key secrecy",
+      "72",
+      "57.6%"
+    ],
+    [
+      "Man-in-the-middle resistance",
+      "72",
+      "57.6%"
+    ],
+    [
+      "Impersonation resistance",
+      "61",
+      "48.8%"
+    ],
+    [
+      "Unlinkability",
+      "45",
+      "36.0%"
+    ],
+    [
+      "Forward secrecy claims",
+      "37",
+      "29.6%"
+    ],
+    [
+      "KCI resistance as named",
+      "2",
+      "1.6%"
+    ]
   ],
-  [
-   "Fog privacy [15]",
-   "Privacy and access control",
-   "Systematic review of authentication, sharing, and storage",
-   "Privacy mechanisms across fog services"
+  "T7Joint": [
+    [
+      "Property",
+      "Total",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    [
+      "Anonymity or identity hiding",
+      "106",
+      "26",
+      "36",
+      "11",
+      "9",
+      "24"
+    ],
+    [
+      "Replay resistance",
+      "99",
+      "24",
+      "35",
+      "10",
+      "9",
+      "21"
+    ],
+    [
+      "Revocation",
+      "86",
+      "18",
+      "32",
+      "7",
+      "9",
+      "20"
+    ],
+    [
+      "Mutual authentication",
+      "84",
+      "23",
+      "26",
+      "10",
+      "7",
+      "18"
+    ],
+    [
+      "Session key secrecy",
+      "72",
+      "24",
+      "26",
+      "5",
+      "6",
+      "11"
+    ],
+    [
+      "Man-in-the-middle resistance",
+      "72",
+      "19",
+      "24",
+      "6",
+      "8",
+      "15"
+    ],
+    [
+      "Impersonation resistance",
+      "61",
+      "18",
+      "23",
+      "4",
+      "6",
+      "10"
+    ],
+    [
+      "Unlinkability",
+      "45",
+      "12",
+      "21",
+      "3",
+      "2",
+      "7"
+    ],
+    [
+      "Forward secrecy claims",
+      "37",
+      "13",
+      "14",
+      "3",
+      "3",
+      "4"
+    ],
+    [
+      "KCI resistance as named",
+      "2",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0"
+    ]
   ],
-  [
-   "Zero trust [18]",
-   "Architecture and policy",
-   "Architectural and policy synthesis",
-   "Identity governance and enforcement"
+  "Index125": [
+    [
+      "Mechanism",
+      "Class",
+      "Count",
+      "Studies"
+    ],
+    [
+      "Ledger-mediated",
+      "A",
+      "16",
+      "[9, 11, 13, 60, 67, 94, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]"
+    ],
+    [
+      "Ledger-mediated",
+      "B",
+      "13",
+      "[34, 38, 58, 59, 64, 113, 114, 115, 116, 117, 118, 129, 131]"
+    ],
+    [
+      "Ledger-mediated",
+      "C",
+      "8",
+      "[66, 119, 120, 121, 122, 123, 124, 125]"
+    ],
+    [
+      "Ledger-mediated",
+      "D",
+      "11",
+      "[35, 37, 61, 63, 126, 127, 128, 130, 132, 133, 142]"
+    ],
+    [
+      "Ledger-mediated",
+      "E",
+      "20",
+      "[24, 36, 39, 56, 62, 65, 98, 99, 134, 135, 136, 137, 138, 139, 140, 141, 143, 144, 145, 146]"
+    ],
+    [
+      "Certificateless",
+      "A",
+      "3",
+      "[40, 69, 147]"
+    ],
+    [
+      "Certificateless",
+      "B",
+      "7",
+      "[68, 70, 96, 100, 148, 149, 150]"
+    ],
+    [
+      "Certificateless",
+      "C",
+      "1",
+      "[57]"
+    ],
+    [
+      "Certificateless",
+      "D",
+      "1",
+      "[151]"
+    ],
+    [
+      "Certificateless",
+      "E",
+      "4",
+      "[152, 153, 154, 155]"
+    ],
+    [
+      "Privacy credential",
+      "A",
+      "1",
+      "[73]"
+    ],
+    [
+      "Privacy credential",
+      "B",
+      "1",
+      "[72]"
+    ],
+    [
+      "Privacy credential",
+      "C",
+      "1",
+      "[74]"
+    ],
+    [
+      "Privacy credential",
+      "E",
+      "3",
+      "[71, 75, 156]"
+    ],
+    [
+      "Hardware or device",
+      "A",
+      "1",
+      "[77]"
+    ],
+    [
+      "Hardware or device",
+      "B",
+      "2",
+      "[10, 78]"
+    ],
+    [
+      "Hardware or device",
+      "C",
+      "1",
+      "[76]"
+    ],
+    [
+      "Group or ring signature",
+      "B",
+      "5",
+      "[79, 80, 81, 82, 157]"
+    ],
+    [
+      "Group or ring signature",
+      "E",
+      "1",
+      "[83]"
+    ],
+    [
+      "Post-quantum",
+      "A",
+      "1",
+      "[87]"
+    ],
+    [
+      "Post-quantum",
+      "B",
+      "5",
+      "[84, 85, 86, 88, 158]"
+    ],
+    [
+      "Other conventional",
+      "A",
+      "4",
+      "[12, 95, 159, 160]"
+    ],
+    [
+      "Other conventional",
+      "B",
+      "8",
+      "[89, 90, 91, 93, 97, 161, 162, 163]"
+    ],
+    [
+      "Other conventional",
+      "E",
+      "7",
+      "[14, 55, 92, 164, 165, 166, 167]"
+    ]
   ],
-  [
-   "Collaborative computing [16]",
-   "Digital twins, federated and swarm learning",
-   "Industrial collaboration architectures",
-   "Security and privacy in industrial collaboration"
+  "ByYear": [
+    [
+      "Citation year",
+      "Studies",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Ledger used",
+      "Primary ledger"
+    ],
+    [
+      "2021",
+      "3",
+      "0",
+      "2",
+      "0",
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    [
+      "2022",
+      "20",
+      "1",
+      "3",
+      "4",
+      "5",
+      "7",
+      "19",
+      "14"
+    ],
+    [
+      "2023",
+      "16",
+      "1",
+      "5",
+      "0",
+      "5",
+      "5",
+      "14",
+      "12"
+    ],
+    [
+      "2024",
+      "32",
+      "11",
+      "9",
+      "2",
+      "2",
+      "8",
+      "29",
+      "16"
+    ],
+    [
+      "2025",
+      "33",
+      "5",
+      "14",
+      "5",
+      "0",
+      "9",
+      "27",
+      "16"
+    ],
+    [
+      "2026",
+      "21",
+      "8",
+      "8",
+      "0",
+      "0",
+      "5",
+      "17",
+      "8"
+    ]
   ],
-  [
-   "Yalli et al., 2025 [19]",
-   "IoT authentication models, protocols, and enabling technologies",
-   "2014--2023; 100 papers; PRISMA; quantitative quality assessment; two authors assessed eligibility",
-   "Security requirements and reported defenses across IoT technologies"
-  ],
-  [
-   "Toe et al., 2026 [6]",
-   "LoRaWAN threats and AIoT defenses by layer",
-   "2020--2025; 81 papers; PRISMA-based systematic mapping and descriptive statistics",
-   "Threats and defenses by layer using ATT&CK terminology"
-  ],
-  [
-   "This study",
-   "Evidence per study and property queries in three cases",
-   "2021--2026; 125 studies; Web of Science and Scopus plus supplementary sources; study-level coding and group comparisons",
-   "Evidence by mechanism and symbolic queries for selected protocol properties"
+  "ByRound": [
+    [
+      "Round",
+      "Studies",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Ledger used",
+      "Primary ledger"
+    ],
+    [
+      "1",
+      "101",
+      "22",
+      "34",
+      "9",
+      "11",
+      "25",
+      "90",
+      "58"
+    ],
+    [
+      "2",
+      "24",
+      "4",
+      "7",
+      "2",
+      "1",
+      "10",
+      "19",
+      "10"
+    ]
   ]
- ],
- "T2Questions": [
-  [
-   "Question",
-   "Sections",
-   "Tables, figures, and equations",
-   "Supporting records"
-  ],
-  [
-   "RQ1",
-   "III-E, VII-A, VII-B",
-   "Figs. 5 and 6; Table 5",
-   "Study-level coding"
-  ],
-  [
-   "RQ2",
-   "V, VI, VII-C, VII-D",
-   "Figs. 4 and 6; Tables 4, 6, 7, and 8",
-   "Mechanism assignments and property tags"
-  ],
-  [
-   "RQ3",
-   "III-F, VIII",
-   "Table 9; model logs and assumptions for the six skeletons",
-   "Case records and logs in the protocol archive"
-  ],
-  [
-   "RQ4",
-   "III-G, IX",
-   "Fig. 7; 9--10",
-   "Timing logs, summaries, byte counts, and link assumptions"
-  ]
- ],
- "T3Screen": [
-  [
-   "Stage",
-   "Count",
-   "Basis"
-  ],
-  [
-   "Before deduplication",
-   "271",
-   "115 Web of Science and 156 cleaned Scopus records"
-  ],
-  [
-   "Initial decisions",
-   "131",
-   "Paired decisions; one background item of unknown origin"
-  ],
-  [
-   "Initial list",
-   "130",
-   "98 title matches and 32 supplementary records"
-  ],
-  [
-   "Initial inclusions",
-   "101",
-   "Other 29: 14 background, 3 before the window, 1 preprint, 11 out of scope"
-  ],
-  [
-   "Archive review",
-   "72",
-   "24 added, 45 excluded, 1 background, 2 linked to existing studies"
-  ],
-  [
-   "Included studies",
-   "125",
-   "One entry per study for mechanism, ledger use, and evidence"
-  ]
- ],
- "T4Design": [
-  [
-   "Family",
-   "Design",
-   "Risk condition",
-   "Verification challenge",
-   "Implication"
-  ],
-  [
-   "Ledger-mediated trust",
-   "authenticated ledger state carries credentials, keys, revocation, or cross-domain result anchoring",
-   "stale/non-final state and off-chain transcript misbinding",
-   "AKE tools abstract consensus and contract transitions",
-   "ledger presence is common, but it is primary evidence in 68 of 125 studies"
-  ],
-  [
-   "Certificateless split-key",
-   "KGC partial key combines with an independent user secret",
-   "public-key replacement, malicious KGC, or weak domain binding",
-   "requires explicit Type-I/II and corruption games",
-   "reduces certificate and escrow burdens but retains partial-key trust"
-  ],
-  [
-   "ZK/privacy credential",
-   "proof of valid secret, certificate, or attribute without disclosure",
-   "setup, proof soundness, revocation, or session binding outside the model",
-   "opaque proof terms do not establish zero knowledge",
-   "privacy evidence must be composed with authentication and freshness"
-  ],
-  [
-   "Other conventional",
-   "threshold, attribute, accumulator, biometric, or physical-layer mechanisms",
-   "heterogeneous acceptance predicates prevent one shared failure model",
-   "verification obligation is mechanism-specific",
-   "retain detailed mechanism tags; do not infer a common ancestry"
-  ],
-  [
-   "Hardware or device",
-   "PUF or trusted hardware provides device-bound evidence",
-   "noise, helper data, modeling, lifecycle, or side-channel failure",
-   "symbolic models cannot prove the physical root",
-   "a tool can check a message flow but not physical unclonability"
-  ],
-  [
-   "Group or ring signature",
-   "anonymity-set membership is authenticated with optional opening/tracing",
-   "opener abuse, revocation staleness, or session misbinding",
-   "needs accountability/equivalence reasoning",
-   "unforgeability alone does not prove anonymous authenticated key agreement"
-  ],
-  [
-   "Post-quantum",
-   "lattice- or hash-based primitive generates authentication evidence",
-   "parameter, downgrade, state, size, or side-channel failure",
-   "protocol tools abstract PQ assumptions; reductions remain separate",
-   "migration claims require parameter-specific, transcript-bound evidence"
-  ]
- ],
- "T5Ledger": [
-  [
-   "Ledger role",
-   "Total",
-   "A",
-   "B",
-   "C",
-   "D",
-   "E"
-  ],
-  [
-   "Primary evidence",
-   "68",
-   "16",
-   "10",
-   "8",
-   "13",
-   "21"
-  ],
-  [
-   "Other mechanism primary",
-   "41",
-   "6",
-   "22",
-   "2",
-   "1",
-   "10"
-  ],
-  [
-   "No ledger",
-   "15",
-   "4",
-   "6",
-   "0",
-   "0",
-   "5"
-  ],
-  [
-   "Unclear",
-   "1",
-   "0",
-   "0",
-   "1",
-   "0",
-   "0"
-  ],
-  [
-   "Total",
-   "125",
-   "26",
-   "38",
-   "11",
-   "14",
-   "36"
-  ]
- ],
- "T6Claims": [
-  [
-   "Property",
-   "First (101)",
-   "Added (24)",
-   "Total",
-   "Share"
-  ],
-  [
-   "Anonymity or identity hiding",
-   "90",
-   "15",
-   "105",
-   "84.0%"
-  ],
-  [
-   "Replay resistance",
-   "76",
-   "19",
-   "95",
-   "76.0%"
-  ],
-  [
-   "Revocation",
-   "73",
-   "12",
-   "85",
-   "68.0%"
-  ],
-  [
-   "Mutual authentication",
-   "69",
-   "14",
-   "83",
-   "66.4%"
-  ],
-  [
-   "Session key secrecy",
-   "62",
-   "10",
-   "72",
-   "57.6%"
-  ],
-  [
-   "Man-in-the-middle resistance",
-   "58",
-   "13",
-   "71",
-   "56.8%"
-  ],
-  [
-   "Impersonation resistance",
-   "47",
-   "13",
-   "60",
-   "48.0%"
-  ],
-  [
-   "Unlinkability",
-   "40",
-   "5",
-   "45",
-   "36.0%"
-  ],
-  [
-   "Forward secrecy claims",
-   "33",
-   "5",
-   "38",
-   "30.4%"
-  ],
-  [
-   "KCI resistance as named",
-   "1",
-   "1",
-   "2",
-   "1.6%"
-  ]
- ],
- "Index125": [
-  [
-   "Mechanism",
-   "Class",
-   "Count",
-   "Studies"
-  ],
-  [
-   "Ledger-mediated",
-   "A",
-   "16",
-   "[103, 104, 105, 11, 106, 107, 108, 9, 109, 110, 111, 112, 13, 60, 94, 67]"
-  ],
-  [
-   "Ledger-mediated",
-   "B",
-   "10",
-   "[113, 114, 59, 115, 38, 64, 116, 58, 117, 118]"
-  ],
-  [
-   "Ledger-mediated",
-   "C",
-   "8",
-   "[119, 120, 121, 122, 66, 123, 124, 125]"
-  ],
-  [
-   "Ledger-mediated",
-   "D",
-   "13",
-   "[126, 127, 128, 129, 130, 131, 34, 132, 35, 133, 63, 61, 37]"
-  ],
-  [
-   "Ledger-mediated",
-   "E",
-   "21",
-   "[98, 99, 24, 134, 135, 39, 136, 137, 36, 138, 139, 140, 65, 141, 142, 62, 143, 144, 145, 56, 146]"
-  ],
-  [
-   "Certificateless",
-   "A",
-   "3",
-   "[40, 147, 69]"
-  ],
-  [
-   "Certificateless",
-   "B",
-   "7",
-   "[100, 148, 149, 68, 70, 150, 96]"
-  ],
-  [
-   "Certificateless",
-   "C",
-   "1",
-   "[57]"
-  ],
-  [
-   "Certificateless",
-   "D",
-   "1",
-   "[151]"
-  ],
-  [
-   "Certificateless",
-   "E",
-   "4",
-   "[152, 153, 154, 155]"
-  ],
-  [
-   "Privacy credential",
-   "A",
-   "1",
-   "[73]"
-  ],
-  [
-   "Privacy credential",
-   "B",
-   "1",
-   "[72]"
-  ],
-  [
-   "Privacy credential",
-   "C",
-   "1",
-   "[74]"
-  ],
-  [
-   "Privacy credential",
-   "E",
-   "3",
-   "[156, 71, 75]"
-  ],
-  [
-   "Hardware or device",
-   "A",
-   "1",
-   "[77]"
-  ],
-  [
-   "Hardware or device",
-   "B",
-   "2",
-   "[10, 78]"
-  ],
-  [
-   "Hardware or device",
-   "C",
-   "1",
-   "[76]"
-  ],
-  [
-   "Group or ring signature",
-   "B",
-   "5",
-   "[79, 81, 157, 80, 82]"
-  ],
-  [
-   "Group or ring signature",
-   "E",
-   "1",
-   "[83]"
-  ],
-  [
-   "Post-quantum",
-   "A",
-   "1",
-   "[87]"
-  ],
-  [
-   "Post-quantum",
-   "B",
-   "5",
-   "[84, 158, 86, 85, 88]"
-  ],
-  [
-   "Other conventional",
-   "A",
-   "4",
-   "[159, 160, 12, 95]"
-  ],
-  [
-   "Other conventional",
-   "B",
-   "8",
-   "[89, 161, 90, 91, 162, 163, 97, 93]"
-  ],
-  [
-   "Other conventional",
-   "E",
-   "7",
-   "[164, 165, 166, 92, 55, 167, 14]"
-  ]
- ],
- "Fig4Mechanisms": [
-  [
-   "Mechanism",
-   "Count"
-  ],
-  [
-   "Ledger-mediated",
-   "68"
-  ],
-  [
-   "Other conventional",
-   "19"
-  ],
-  [
-   "Certificateless",
-   "16"
-  ],
-  [
-   "Privacy credential",
-   "6"
-  ],
-  [
-   "Group or ring signature",
-   "6"
-  ],
-  [
-   "Post-quantum",
-   "6"
-  ],
-  [
-   "Hardware or device",
-   "4"
-  ]
- ],
- "Fig5Evidence": [
-  [
-   "Evidence",
-   "Count",
-   "Share"
-  ],
-  [
-   "A: Symbolic analysis",
-   "26",
-   "20.8%"
-  ],
-  [
-   "B: Computational argument",
-   "38",
-   "30.4%"
-  ],
-  [
-   "C: Belief logic",
-   "11",
-   "8.8%"
-  ],
-  [
-   "D: Other formal claim",
-   "14",
-   "11.2%"
-  ],
-  [
-   "E: Informal or none of A--D",
-   "36",
-   "28.8%"
-  ]
- ],
- "Fig6Matrix": [
-  [
-   "Mechanism",
-   "A",
-   "B",
-   "C",
-   "D",
-   "E",
-   "Total"
-  ],
-  [
-   "Ledger-mediated",
-   "16",
-   "10",
-   "8",
-   "13",
-   "21",
-   "68"
-  ],
-  [
-   "Certificateless",
-   "3",
-   "7",
-   "1",
-   "1",
-   "4",
-   "16"
-  ],
-  [
-   "Privacy credential",
-   "1",
-   "1",
-   "1",
-   "0",
-   "3",
-   "6"
-  ],
-  [
-   "Hardware or device",
-   "1",
-   "2",
-   "1",
-   "0",
-   "0",
-   "4"
-  ],
-  [
-   "Group or ring signature",
-   "0",
-   "5",
-   "0",
-   "0",
-   "1",
-   "6"
-  ],
-  [
-   "Post-quantum",
-   "1",
-   "5",
-   "0",
-   "0",
-   "0",
-   "6"
-  ],
-  [
-   "Other conventional",
-   "4",
-   "8",
-   "0",
-   "0",
-   "7",
-   "19"
-  ],
-  [
-   "Total",
-   "26",
-   "38",
-   "11",
-   "14",
-   "36",
-   "125"
-  ]
- ],
- "T7Joint": [
-  [
-   "Property",
-   "Total",
-   "A",
-   "B",
-   "C",
-   "D",
-   "E"
-  ],
-  [
-   "Anonymity or identity hiding",
-   "105",
-   "25",
-   "33",
-   "11",
-   "11",
-   "25"
-  ],
-  [
-   "Replay resistance",
-   "95",
-   "21",
-   "34",
-   "10",
-   "9",
-   "21"
-  ],
-  [
-   "Revocation",
-   "85",
-   "17",
-   "30",
-   "7",
-   "10",
-   "21"
-  ],
-  [
-   "Mutual authentication",
-   "83",
-   "22",
-   "26",
-   "10",
-   "7",
-   "18"
-  ],
-  [
-   "Session key secrecy",
-   "72",
-   "24",
-   "25",
-   "5",
-   "7",
-   "11"
-  ],
-  [
-   "Man-in-the-middle resistance",
-   "71",
-   "18",
-   "24",
-   "6",
-   "8",
-   "15"
-  ],
-  [
-   "Impersonation resistance",
-   "60",
-   "17",
-   "22",
-   "4",
-   "6",
-   "11"
-  ],
-  [
-   "Unlinkability",
-   "45",
-   "12",
-   "19",
-   "3",
-   "4",
-   "7"
-  ],
-  [
-   "Forward secrecy claims",
-   "38",
-   "13",
-   "14",
-   "3",
-   "4",
-   "4"
-  ],
-  [
-   "KCI resistance as named",
-   "2",
-   "0",
-   "2",
-   "0",
-   "0",
-   "0"
-  ]
- ],
- "T8Checks": [
-  [
-   "Family",
-   "Condition to check",
-   "Protocol risk and industrial context",
-   "Evidence needed"
-  ],
-  [
-   "Ledger-mediated trust",
-   "ledger freshness, finality, revocation epoch, and relay or cache state",
-   "stale credential accepted across domains. ICS tactic: Lateral Movement (TA0109) when acceptance enables access to another ICS system.",
-   "finality and freshness state model, with stale-proof and relay/cache negative controls"
-  ],
-  [
-   "Certificateless split-key",
-   "partial-key replacement, KGC exposure, and KCI binding",
-   "peer impersonation through key substitution. ICS technique: Adversary-in-the-Middle (T0830) if an intermediary alters key material in transit.",
-   "explicit Type-I and Type-II corruption and replacement rules, plus KCI agreement queries"
-  ],
-  [
-   "ZK/privacy credential",
-   "proof soundness, credential-to-session binding, and revocation privacy",
-   "credential misuse or binding to the wrong session.",
-   "knowledge and equivalence analysis, plus a credential freshness query"
-  ],
-  [
-   "Other conventional",
-   "mechanism-specific threshold, attribute, accumulator, or physical predicate",
-   "Protocol risk depends on the accepted evidence and deployment context.",
-   "explicit predicate and a negative control for the scheme"
-  ],
-  [
-   "Hardware or device",
-   "enrollment replay, helper-data exposure, response noise, and TEE compromise",
-   "device impersonation or reliance on compromised hardware.",
-   "empirical device evidence and a transcript-binding model"
-  ],
-  [
-   "Group or ring signature",
-   "opener policy, revocation freshness, and traceability",
-   "misuse of opening authority or acceptance of revoked members.",
-   "session-bound opening, accountability, and unlinkability analysis"
-  ],
-  [
-   "Post-quantum",
-   "parameter identifiers, hybrid downgrade flags, and state or side-channel assumptions",
-   "downgrade during negotiation or inconsistent parameter binding.",
-   "transcript-bound policy and a parameter-specific post-quantum security game"
-  ]
- ],
- "T9Cases": [
-  [
-   "Protocol and tool",
-   "Established queries and variant results",
-   "Counterexamples and open queries",
-   "Scope"
-  ],
-  [
-   "C1: CCAP  [39] (ProVerif)",
-   "real-identity non-derivability; ledger validation before PAS_B acceptance; non-injective authentication",
-   "injective authentication INCONCLUSIVE; nonce/cache variant also INCONCLUSIVE",
-   "printed flow does not expose sufficient state for a one-to-one replay-cache correspondence; the variant does not establish complete protocol validation"
-  ],
-  [
-   "C2: CL-BASA  [40] (ProVerif and Scyther)",
-   "session-payload secrecy; BASB validation before V accepts; non-injective responder origin; one transcript-binding variant removes one ProVerif counterexample",
-   "responder injective agreement ATTACK (model-level); initiator non-injective agreement ATTACK (model-level); stronger Scyther synchronization unresolved",
-   "replay-cache consumption and initiator-side session/role binding remain incomplete; the variant is not a full protocol proof"
-  ],
-  [
-   "C3: BCAE  [38] (ProVerif)",
-   "session-payload secrecy; E_a acceptance implies an E_b response; E_b acceptance implies BCCA registration",
-   "E_b acceptance implies E_a start and final acceptance ATTACK (model-level)",
-   "fresh-ephemeral possession and final key-confirmation state are not bound to the responder's acceptance event in the abstraction"
-  ]
- ],
- "ByYear": [
-  [
-   "Citation year",
-   "Studies",
-   "A",
-   "B",
-   "C",
-   "D",
-   "E",
-   "Ledger used",
-   "Primary ledger"
-  ],
-  [
-   "2021",
-   "3",
-   "0",
-   "2",
-   "0",
-   "0",
-   "1",
-   "3",
-   "2"
-  ],
-  [
-   "2022",
-   "20",
-   "1",
-   "3",
-   "4",
-   "4",
-   "8",
-   "19",
-   "14"
-  ],
-  [
-   "2023",
-   "16",
-   "1",
-   "4",
-   "0",
-   "6",
-   "5",
-   "14",
-   "12"
-  ],
-  [
-   "2024",
-   "32",
-   "11",
-   "8",
-   "2",
-   "3",
-   "8",
-   "29",
-   "16"
-  ],
-  [
-   "2025",
-   "33",
-   "5",
-   "13",
-   "5",
-   "1",
-   "9",
-   "27",
-   "16"
-  ],
-  [
-   "2026",
-   "21",
-   "8",
-   "8",
-   "0",
-   "0",
-   "5",
-   "17",
-   "8"
-  ]
- ],
- "ByRound": [
-  [
-   "Round",
-   "Studies",
-   "A",
-   "B",
-   "C",
-   "D",
-   "E",
-   "Ledger used",
-   "Primary ledger"
-  ],
-  [
-   "1",
-   "101",
-   "22",
-   "31",
-   "9",
-   "13",
-   "26",
-   "90",
-   "58"
-  ],
-  [
-   "2",
-   "24",
-   "4",
-   "7",
-   "2",
-   "1",
-   "10",
-   "19",
-   "10"
-  ]
- ]
 }

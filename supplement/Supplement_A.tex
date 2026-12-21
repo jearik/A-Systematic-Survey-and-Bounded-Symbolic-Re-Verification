@@ -1,0 +1,71 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,booktabs,xcolor}
+\setmainfont{Times New Roman}
+\setCJKmainfont[BoldFont=SimHei]{SimSun}
+\definecolor{navy}{HTML}{194564}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\hd}[1]{\par\medskip{\large\bfseries\color{navy}#1}\par}
+\newcommand{\matrixdata}[7]{\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+#1 & #2 & #3 & #4 & #5 & #6 & #7\\\midrule
+#2 & 100 & 7 & 1 & 0 & 0 & 108\\
+#3 & 0 & 5 & 0 & 1 & 0 & 6\\
+#4 & 0 & 0 & 13 & 0 & 0 & 13\\
+#5 & 0 & 0 & 0 & 3 & 0 & 3\\
+#6 & 0 & 0 & 0 & 0 & 1 & 1\\\midrule
+#7 & 100 & 12 & 14 & 4 & 1 & 131\\\bottomrule
+\end{tabular*}\end{center}}
+\newcommand{\formulae}{\[
+p_o=\frac{\sum_i n_{ii}}{N},\qquad p_e=\frac{\sum_i n_{i+}n_{+i}}{N^2},\qquad
+\kappa=\frac{p_o-p_e}{1-p_e}.
+\]}
+\newcommand{\binary}{\[
+p_o=\frac{100+23}{131}\approx93.9\%,\qquad p_e=\frac{108\times100+23\times31}{131^2},\qquad\kappa\approx0.814.
+\]}
+\newcommand{\five}{\[
+p_o=\frac{100+5+13+3+1}{131}\approx93.1\%,\quad
+p_e=\frac{108\times100+6\times12+13\times14+3\times4+1\times1}{131^2}.
+\]}
+\begin{document}
+{\color{navy}\LARGE\bfseries Supplement A. Screening agreement}\par
+Section III-D \hfill Cross-domain authentication in the Internet of Things
+\hrule
+\hd{A.1\quad Sample and unit of analysis}
+The review included 125 studies from a register of 202 records. Screening agreement measures how often the two assessments assigned the same disposition before consensus, including when both assessments excluded a record. The unit is a pair of decisions on the same record.
+
+The agreement file contains 131 pairs. Of these, 130 correspond to entries in the screening register. One background item of unknown origin contributes to agreement only. The other 72 records in the register do not enter this calculation. The estimates describe the paired decisions, not the entire register. The separate analysis of mechanism and evidence coding uses 100 studies that both assessments classified as eligible.
+\hd{A.2\quad Paired decisions}
+The counts in \texttt{ScreeningAgreement.csv} are arranged by the first assessment (rows) and the second (columns). The date category identifies publications before the eligibility window.
+\matrixdata{First / Second}{Include}{Out of scope}{Background}{Before 2021}{Preprint}{Total}
+\hd{A.3\quad Observed agreement and unweighted Cohen's kappa}
+For $N=131$, $n_{ii}$ denotes a diagonal count, and $n_{i+}$ and $n_{+i}$ denote row and column totals. We use the exact fractions for observed agreement $p_o$ and chance agreement $p_e$ before rounding.
+\formulae
+\textbf{Binary inclusion.} Combining the four noninclusion categories gives 100 pairs in which both assessments included the record, 23 in which neither did, and eight disagreements.
+\binary
+\textbf{Five dispositions.} The assessments agreed on 122 records. One pair differed between out of scope and publication before 2021, so it counted as agreement only in the binary comparison.
+\five
+The five-category coefficient is $\kappa\approx0.807$. Run \texttt{python -X utf8 check.py} in the supplement directory to reproduce both estimates.
+\newpage
+{\color{navy}\LARGE\bfseries 补充材料 A\quad 文献筛选一致性}\par
+对应正文第 III-D 节\hfill 物联网跨域认证的安全证据
+\hrule
+\hd{A.1\quad 样本范围与统计单位}
+筛选清单共 202 条记录，最终纳入 125 项研究。筛选一致性衡量双方在达成共识前对同一条记录的判定是否相同，包括双方均未纳入的情形。统计单位是同一条记录上的一对判定。
+
+一致性分析共使用 131 对判定。其中 130 对对应筛选清单中的记录，另有一条来源不明的背景材料仅计入一致性分析。筛选清单中其余 72 条记录不参与本项计算。因此，一致性系数反映的是配对判定样本的一致程度。主机制和证据类别的编码一致性另按双方均判定纳入的 100 项研究计算。
+\hd{A.2\quad 配对判定频数矩阵}
+行、列分别表示第一份和第二份审核记录的判定。各单元格为 \texttt{ScreeningAgreement.csv} 中的频数。“早于 2021 年”指发表时间早于研究时间窗。
+\matrixdata{判定}{纳入}{范围外}{背景}{早于 2021 年}{预印本}{合计}
+\hd{A.3\quad 观察一致率与未加权 Cohen's kappa}
+设 $N=131$，$n_{ii}$ 为对角线频数，$n_{i+}$ 和 $n_{+i}$ 分别为对应行和列的合计。计算时使用观察一致率 $p_o$ 和随机一致率 $p_e$ 的精确值，仅对展示结果取近似值。
+\formulae
+\textbf{按是否纳入统计。} 将纳入以外的四类合并为“未纳入”。双方均纳入 100 条，均未纳入 23 条，另有 8 条判定不同。
+\binary
+\textbf{按五类判定结果统计。} 双方对 122 条记录的判定相同。另有一条在两份记录中分别判为“范围外”和“早于 2021 年”，仅在二分类时计为一致。
+\five
+五分类的 $\kappa\approx0.807$。在补充材料目录下运行 \texttt{python -X utf8 check.py} 可复算两项系数。
+\end{document}
